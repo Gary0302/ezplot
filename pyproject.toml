@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ezplot"
+version = "0.1.0"
+description = "Simple, beautiful charts with multilingual support. SVG-native."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["chart", "plot", "svg", "visualization", "matplotlib", "CJK", "multilingual"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+    "fonttools>=4.0",
+]
+
+[project.optional-dependencies]
+png = ["resvg-py"]
+dataframe = ["pandas"]
+all = ["resvg-py", "pandas"]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/ezplot"
+Issues = "https://github.com/yourusername/ezplot/issues"
